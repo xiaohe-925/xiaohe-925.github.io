@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>作品画廊-光影世界</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 头部导航 -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">光影世界</div>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="gallery.html" class="active">作品画廊</a></li>
+                <li><a href="photographers.html">摄影师</a></li>
+                <li><a href="blog.html">摄影博客</a></li>
+                <li><a href="contact.html">联系我们</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 画廊页面内容 -->
+    <section class="gallery-page">
+        <h2>作品画廊</h2>
+        <div class="gallery-filter">
+            <button class="filter-btn active" data-filter="all">全部</button>
+            <button class="filter-btn" data-filter="nature">自然</button>
+            <button class="filter-btn" data-filter="city">城市</button>
+            <button class="filter-btn" data-filter="people">人文</button>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item" data-category="nature">
+                <img src="images/photo2.jpg" alt="自然摄影1">
+            </div>
+            <div class="gallery-item" data-category="city">
+                <img src="images/photo1.jpg" alt="城市摄影1">
+            </div>
+            <div class="gallery-item" data-category="people">
+                <img src="images/photo3.jpg" alt="人文摄影1">
+            </div>
+            <div class="gallery-item" data-category="nature">
+                <img src="images/photo2.jpg" alt="自然摄影2">
+            </div>
+            <div class="gallery-item" data-category="city">
+                <img src="images/photo1.jpg" alt="城市摄影2">
+            </div>
+            <div class="gallery-item" data-category="people">
+                <img src="images/photo3.jpg" alt="人文摄影2">
+            </div>
+        </div>
+    </section>
+
+    <!-- 底部 -->
+    <footer>
+        <p>&copy; 2025 光影世界 摄影网站. 保留所有权利.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
